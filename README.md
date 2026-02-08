@@ -33,4 +33,4 @@ I am a **Data Engineer with 4 years of experience** specializing in building rob
 ---
 
 ## 📫 Contact - akhiludayabhanu10@gmail.com
-* **Role Interest:** Senior Azure Data Engineer / Databricks Specialist (CL8/9)
+* **Role Interest:** Azure Data Engineer / Databricks / Data engineer
